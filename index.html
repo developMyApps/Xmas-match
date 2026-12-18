@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El Clásico del Polvorón · 25 de diciembre</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pachanga navideña 5 vs 5 después del postre. Reglas, cromos y zona interactiva.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+<style>
+:root{--bg:#0d3126;--bg2:#13402f;--card:#164a38;--gold:#d9ae55;--gold2:#f0d28b;--red:#a84444;--ink:#f4ecd8;--mute:#b9c9b8;--line:#2f6b52}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.01em}
+header{padding:34px 18px 20px;text-align:center;background:radial-gradient(ellipse at top,#1c5a43 0,var(--bg) 70%);border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:clamp(2rem,9vw,3.6rem);line-height:1.05;color:var(--gold2)}
+header p{margin:10px auto 0;max-width:34em;color:var(--mute)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.meta span{border:1px solid var(--gold);color:var(--gold2);padding:5px 12px;border-radius:99px;font-size:.88rem}
+.alert{margin:16px auto 0;max-width:30em;font-size:.9rem;color:#f2c9c9;border-left:3px solid var(--red);padding:4px 12px;text-align:left;background:rgba(168,68,68,.12)}
+nav{position:sticky;top:0;z-index:5;display:flex;background:var(--bg);border-bottom:1px solid var(--line)}
+nav button{flex:1;padding:14px 6px;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);font:600 .95rem system-ui,sans-serif;cursor:pointer}
+nav button[aria-selected=true]{color:var(--gold2);border-bottom-color:var(--gold)}
+button:focus-visible,.pl:focus-visible,svg:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:22px 16px 60px}
+section[hidden]{display:none}
+h2{font-size:1.7rem;margin:6px 0 14px;color:var(--gold2)}
+h3{margin:0 0 6px;font-size:1.2rem}
+.gold{border:2px solid var(--gold);background:linear-gradient(135deg,#1b5640,#123b2c);padding:16px 18px;border-radius:6px;margin-bottom:22px}
+.gold h3{color:var(--gold2)}
+.rules{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.rule{background:var(--card);border-left:4px solid var(--gold);padding:12px 14px;border-radius:4px}
+.rule p{margin:0;color:var(--mute);font-size:.95rem}
+.note{font-size:.85rem;color:var(--mute);margin-top:26px;padding-top:12px;border-top:1px dashed var(--line)}
+.chips{display:flex;gap:8px;margin-bottom:16px}
+.chip{padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font:inherit;font-size:.9rem}
+.chip[aria-pressed=true]{background:var(--gold);color:#2a2008;border-color:var(--gold)}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.cromo{background:linear-gradient(160deg,#f6ecd2,#e6d2a0);color:#2b2414;border-radius:10px;padding:12px;border:3px solid var(--gold);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.cromo .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #2b2414;padding-bottom:4px}
+.cromo .nm{font-family:Georgia,serif;font-size:1.3rem;font-weight:700}
+.cromo .ed{font-size:.85rem;font-weight:700}
+.cromo .emo{font-size:2.6rem;text-align:center;margin:6px 0 0;background:#0d3126;border-radius:6px;padding:4px}
+.cromo .rol{text-align:center;font-style:italic;font-size:.92rem;margin:6px 0}
+.st{display:grid;grid-template-columns:78px 1fr 26px;gap:4px 6px;align-items:center;font-size:.78rem;margin:8px 0}
+.bar{height:7px;background:#c9b57e;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
+.pp{font-size:.85rem;margin:3px 0}.pp b{color:#7b2a2a}
+.mote{margin-top:8px;font-family:Georgia,serif;font-style:italic;text-align:center;border-top:1px solid #2b2414;padding-top:6px;font-size:.95rem}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:22px}
+.panel h3{color:var(--gold2)}
+.sub{color:var(--mute);font-size:.9rem;margin:0 0 12px}
+svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.score{display:flex;gap:8px;margin:10px 0}
+.score div{flex:1;text-align:center;background:var(--card);padding:6px;border-radius:4px;font-size:.8rem;color:var(--mute)}
+.score b{display:block;font-size:1.4rem;color:var(--gold2);font-family:Georgia,serif}
+#msg{min-height:3em;font-family:Georgia,serif;font-style:italic;color:var(--gold2);text-align:center}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{padding:10px 16px;background:var(--gold);color:#2a2008;border:0;border-radius:6px;font:700 .95rem system-ui,sans-serif;cursor:pointer}
+.btn.alt{background:none;color:var(--gold2);border:1px solid var(--gold)}
+.tree{max-width:300px;margin:0 auto}
+.bulb{cursor:pointer;transition:fill .2s,opacity .2s}
+.off .bulb{fill:#3a4a40!important;opacity:.7}
+.twk.on .bulb{animation:tw 1.2s infinite alternate}
+.twk.on .bulb:nth-child(2n){animation-delay:.4s}.twk.on .bulb:nth-child(3n){animation-delay:.8s}
+@keyframes tw{from{opacity:1}to{opacity:.35}}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.tm{background:var(--card);padding:10px;border-radius:6px;min-height:120px}
+.tm h4{margin:0 0 6px;font-family:Georgia,serif;color:var(--gold2);display:flex;justify-content:space-between}
+.pool{display:flex;flex-wrap:wrap;gap:6px}
+.pl{padding:6px 10px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:.88rem;cursor:pointer}
+.pl.A{background:#8a3a3a;border-color:#c06060}.pl.B{background:#2d5f8a;border-color:#5b95c4}
+.pl.fixed{outline:2px solid var(--gold)}
+.tm .pl{margin:2px}
+#warn{font-size:.88rem;color:#f2c9c9;min-height:1.3em;margin-top:6px}
+footer{text-align:center;color:var(--mute);font-size:.8rem;padding:0 16px 30px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+:root{--xred:#c8302f;--xred2:#e5484d}
+header{border-top:6px solid var(--xred)}
+header h1{text-shadow:0 2px 0 rgba(200,48,47,.55)}
+.meta span{border-color:var(--xred2);background:rgba(200,48,47,.22);color:#ffe3d6}
+nav{border-bottom:2px solid var(--xred)}
+nav button[aria-selected=true]{color:#fff;background:rgba(200,48,47,.3);border-bottom-color:var(--xred2)}
+h2{border-left:6px solid var(--xred);padding-left:10px}
+.gold{border-color:var(--xred)}
+.rule{border-left-color:var(--xred)}
+.rule h3{color:var(--gold2)}
+.chip[aria-pressed=true]{background:var(--xred);color:#fff;border-color:var(--xred2)}
+.cromo{border-color:var(--xred)}
+.cromo .ed{background:var(--xred);color:#fff;padding:1px 8px;border-radius:99px}
+.cromo .top{border-bottom-color:var(--xred)}
+.btn{background:var(--xred);color:#fff}
+.btn.alt{background:none;color:var(--gold2);border:1px solid var(--xred2)}
+.btn[aria-pressed=true]{background:var(--gold);color:#2a2008}
+.panel{border-top:3px solid var(--xred)}
+.tm h4{border-bottom:2px solid var(--xred);padding-bottom:4px}
+.score b{color:#ff8a80}
+.pwrap{position:relative;border-radius:6px;overflow:hidden}
+.fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bit{position:absolute;bottom:25%;font-size:1.6rem;animation:pop 1.5s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--dx),-190px) rotate(360deg);opacity:0}}
+.shake{animation:shk .4s}
+@keyframes shk{20%{transform:translate(-5px,3px)}40%{transform:translate(5px,-3px)}60%{transform:translate(-3px,2px)}80%{transform:translate(3px,-2px)}}
+#msg{background:rgba(200,48,47,.14);border-radius:6px;padding:8px 10px;min-height:3.6em;display:flex;align-items:center;justify-content:center}
+.btn,.pl,.chip{min-height:44px}
+@media(max-width:420px){.score{display:grid;grid-template-columns:1fr 1fr}.teams{grid-template-columns:1fr}.btns .btn{flex:1 1 100%}}
+
+.pl.A{background:#b3282d;border-color:#e5484d}
+.pl.B{background:#2f7d4f;border-color:#6fcf97}
+.pl.star{background:var(--gold);color:#2a2008;border-color:#fff0b8;font-weight:700}
+.btn.gr{background:#2f7d4f;color:#fff}
+.como{background:var(--card);border:2px solid var(--gold);border-radius:6px;padding:10px 12px;margin-top:14px}
+.como .btn[aria-pressed=true]{outline:3px solid var(--gold2)}
+.cromo.star{border-color:var(--gold2);background:linear-gradient(160deg,#fff3c4,#f0c860);box-shadow:0 0 0 3px var(--xred),0 8px 22px rgba(217,174,85,.55)}
+.badge-star{display:block;text-align:center;background:var(--xred);color:#fff;font-weight:700;padding:4px 6px;border-radius:99px;margin-bottom:8px;font-size:.82rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>El Clásico del Polvorón</h1>
+  <p>Una pachanga familiar de épica discutible, bajo supervisión de la digestión.</p>
+  <div class="meta"><span>25 de diciembre</span><span>Después de comer el postre</span><span>5 vs 5, aprox.</span></div>
+  <p class="alert">Alerta digestiva máxima. Se ruega no mezclar turrón y sprints.</p>
+</header>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-t="info">Reglas</button>
+  <button role="tab" aria-selected="false" data-t="cromos">Fichas técnicas</button>
+  <button role="tab" aria-selected="false" data-t="juego">Zona interactiva</button>
+</nav>
+<main>
+<section id="info">
+  <h2>Reglas del partido</h2>
+  <div class="gold">
+    <h3>Regla de oro</h3>
+    Carla («Carlotalapelota») y Mano van <b>una en cada equipo, sí o sí</b>. Los equipos se montan después, en el campo o a dedo.
+  </div>
+  <div class="rules">
+    <div class="rule"><h3>🎄 Equipos</h3><p>Equipo Rojo vs. Equipo Verde, con una portera en cada bando y la abuela Neus como comodín reclamable.</p></div>
+    <div class="rule"><h3>⏱️ Dos partes de 20 minutos</h3><p>Con un descanso de 5 minutos. El reloj manda, aunque la digestión opine distinto.</p></div>
+    <div class="rule"><h3>🥅 Dos porterías</h3><p>Separadas a ojo. Si alguien discute la medida, que saque el metro.</p></div>
+    <div class="rule"><h3>♾️ No hay fueras</h3><p>El balón sigue vivo hasta que alguien lo diga o choque con un mueble o el árbol.</p></div>
+    <div class="rule"><h3>🟥 Insultos = expulsión</h3><p>Inmediata y sin apelación. Ni con el VAR ni con el abogado de turno.</p></div>
+    <div class="rule"><h3>😏 Vaciles permitidos</h3><p>Ironías y vaciles en tono humorístico, sí. Ofensas reales, nunca.</p></div>
+    <div class="rule"><h3>🟨 Agresiones</h3><p>Son falta y, si hace falta, tarjeta. El turrón no cuenta como arma, aunque lo parezca.</p></div>
+    <div class="rule"><h3>🙌 Manos prohibidas</h3><p>Nadie toca el balón con la mano, salvo las dos porteras. (Mary, esto va por ti, con cariño.)</p></div>
+  </div>
+  <p class="note">Aviso: esto es una web estática, sin base de datos ni servidor. Todo lo que hagas aquí (chutar, encender el árbol, probar equipos, la musiquita) vive solo en tu navegador y no se comparte con nadie.</p>
+</section>
+
+<section id="cromos" hidden>
+  <h2>Fichas técnicas</h2>
+  <div class="chips">
+    <button class="chip" aria-pressed="true" data-f="all">Todos</button>
+    <button class="chip" aria-pressed="false" data-f="gk">Porteras</button>
+  </div>
+  <div class="cards" id="cards"></div>
+  <p class="note">Estadísticas inventadas con total rigor. Las reclamaciones, por escrito y en el juzgado de Álex.</p>
+</section>
+
+<section id="juego" hidden>
+  <h2>Zona interactiva</h2>
+
+  <div class="panel">
+    <h3>Penalti del Polvorón</h3>
+    <p class="sub">Toca la portería para chutar. Recuerda: aquí no hay fueras, solo muebles.</p>
+    <div id="pwrap" class="pwrap"><div id="fx" class="fx" aria-hidden="true"></div><svg id="pitch" viewBox="0 0 400 270" tabindex="0" role="img" aria-label="Portería de fútbol para chutar penaltis">
+      <rect width="400" height="270" fill="#1d6b3b"/>
+      <g stroke="#2a8050" stroke-width="22" opacity=".5"><path d="M0 200H400M0 245H400"/></g>
+      <rect x="70" y="40" width="260" height="120" fill="#0f2a20" stroke="#f4ecd8" stroke-width="5"/>
+      <g stroke="#f4ecd8" stroke-width=".7" opacity=".35"><path d="M70 70H330M70 100H330M70 130H330M110 40V160M150 40V160M190 40V160M230 40V160M270 40V160M310 40V160"/></g>
+      <g id="gk" style="transition:transform .3s ease-out">
+        <circle cx="200" cy="108" r="14" fill="#e8c9a0"/>
+        <path d="M184 100q-8 -16 4 -22q4 -10 12 -6q10 -8 16 4q12 4 6 20q-6 -10 -12 -10q-10 -6 -26 14z" fill="#3a2418"/>
+        <rect x="186" y="122" width="28" height="36" rx="6" fill="#d9ae55"/>
+        <path d="M186 128l-22 -10M214 128l22 -10" stroke="#d9ae55" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="162" cy="118" r="6" fill="#f4ecd8"/><circle cx="238" cy="118" r="6" fill="#f4ecd8"/>
+      </g>
+      <circle id="spot" cx="200" cy="232" r="3" fill="#f4ecd8" opacity=".7"/>
+      <g id="ball" style="transition:transform .55s cubic-bezier(.2,.7,.3,1)"><circle cx="200" cy="232" r="11" fill="#fff" stroke="#222" stroke-width="2"/><path d="M200 224l7 5-3 8h-8l-3-8z" fill="#222"/></g>
+    </svg></div>
+    <div class="score"><div><b id="sg">0</b>goles</div><div><b id="sp">0</b>paradones</div><div><b id="sa">0</b>anulados</div><div><b id="sf">0</b>choques</div></div>
+    <p id="msg" aria-live="polite">Esperando que alguien se atreva.</p>
+  </div>
+
+  <div class="panel">
+    <h3>Árbol de Navidad</h3>
+    <p class="sub">Toca las bolas para encender o apagar. Cada una tiene opiniones propias.</p>
+    <div class="tree" id="treeBox">
+      <svg id="tree" viewBox="0 0 200 250" aria-label="Árbol de Navidad con luces">
+        <rect x="90" y="205" width="20" height="30" fill="#5b3a22"/>
+        <path d="M100 15L150 80H125L165 140H135L180 205H20L65 140H35L75 80H50Z" fill="#1a6b43" stroke="#0a3a24" stroke-width="3"/>
+        <path d="M100 4l4 9 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="#d9ae55"/>
+        <g id="bulbs"></g>
+      </svg>
+    </div>
+    <div class="btns">
+      <button class="btn" id="music" aria-pressed="false">🎵 Activar musiquita</button>
+      <button class="btn" id="allOn">Encender todo</button>
+      <button class="btn alt" id="allOff">Apagar todo</button>
+      <button class="btn alt" id="villa">Modo villancico</button>
+    </div>
+    <p class="sub">La musiquita solo suena después de pulsar el botón (y con el volumen del móvil subido). Se puede silenciar cuando quieras.</p>
+    <p id="treeMsg" class="sub" style="margin-top:10px" aria-live="polite"></p>
+  </div>
+
+  <div class="panel">
+    <h3>Probador de equipos (de mentira)</h3>
+    <p class="sub">Toca un nombre para rotar: banquillo, Equipo Rojo, Equipo Verde. Los equipos oficiales se deciden después, en el campo o a dedo. Esto es solo para soñar.</p>
+    <div class="teams">
+      <div class="tm"><h4>Equipo Rojo <span id="cA">0/5</span></h4><div class="pool" id="tA"></div></div>
+      <div class="tm"><h4>Equipo Verde <span id="cB">0/5</span></h4><div class="pool" id="tB"></div></div>
+    </div>
+    <p class="sub" style="margin-bottom:6px">Banquillo (y candidatos a árbitro):</p>
+    <div class="pool" id="tN"></div>
+    <div class="como"><b>⭐ Comodín: Neus (83 años)</b><span class="sub" style="display:block;margin:2px 0 8px">No se asigna fija: entra en el equipo que la reclame. No cuenta para el 5 contra 5.</span>
+      <div class="btns" style="margin-top:0"><button class="btn" data-c="1">Reclamar: Equipo Rojo</button><button class="btn gr" data-c="2">Reclamar: Equipo Verde</button><button class="btn alt" data-c="0">Dejar libre</button></div></div>
+    <div id="warn" aria-live="polite"></div>
+    <div class="btns">
+      <button class="btn" id="rand">Sorteo exprés</button>
+      <button class="btn alt" id="swap">Cambiar portera de lado</button>
+      <button class="btn alt" id="clear">Vaciar</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer>Web estática de uso doméstico · Sin cookies, sin servidor, sin compromiso deportivo</footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+
+/* Pestañas */
+$$('nav button').forEach(b=>b.onclick=()=>{
+  $$('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  ['info','cromos','juego'].forEach(id=>$('#'+id).hidden=id!==b.dataset.t);
+  window.scrollTo({top:0});
+});
+
+/* Datos de jugadores: [nombre, edad, emoji, rol, [ritmo,aguante,excusas,digestión], fuerte, débil, mote, tipo] */
+const P=[
+ ['Álex',27,'⚖️','Delantero a tiempo parcial',[7,7,10,7],'Siempre tiene una justificación legal','No sabe si juega o tiene guardia en el juzgado','«Me llaman del juzgado»'],
+ ['Angy Mary',27,'👑','Delantera, la mejor de la liga',[9,8,2,8],'Es la mejor jugadora de la liga y lo sabe todo el mundo','Perdona la vida a los rivales','«La liga es mía»'],
+ ['Carla',19,'🪰','Portera mosca',[8,8,4,9],'Reflejos de mosca y alergia a estar quieta','Guerra fría constante con Josema, vayan en el mismo equipo o no','«Carlotalapelota»'],
+ ['JM Senior',57,'🏃‍♂️','Lateral izquierdo',[3,5,7,4],'Un instinto de banda que a veces coincide con el balón','Con suerte le da a algún balón','«Por la izquierda, con suerte»'],
+ ['Jonathan',28,'⚡','Extremo (según él)',[9,2,4,5],'Se cree el más rápido del equipo y arranca como un cohete','No aguanta ni cinco minutos','«Los primeros cinco minutos son míos»'],
+ ['Josema',14,'😤','Mediocentro quejica',[7,7,9,9],'Energía inagotable para protestar','Siempre contra Carlotalapelota','«Eso es falta»'],
+ ['Mano',54,'💇','Portera estatua',[1,6,6,3],'De lo que grita, no le hace falta altavoz: el vecindario ya tiene VAR','Se queda quieta por si se le deshacen los rizos','«Hoy no me muevo»'],
+ ['Mariajo',52,'📵','Suplente en paradero desconocido',[4,5,7,6],'Imprevisibilidad total: nadie sabe si aparece','Seguramente se ha dejado el móvil en casa y ni se ha enterado del partido','«¿Hay partido?»'],
+ ['Mary',55,'🙌','Pichichi con manos propias',[5,6,5,7],'La pichichi del torneo, goles por doquier','Todavía no sabe que no se juega con la mano','«Fue sin querer»'],
+ ['Neus',83,'👵','Comodín del torneo: entra en el equipo que la reclame',[9,10,1,10],'83 años de pura energía: el as en la manga de quien la reclame','Nunca le dan de comer','«El as en la manga»','star'],
+ ['Vicente',56,'🍷','Jugador de banda con ración de turrón',[3,6,6,2],'Equilibrio sobrehumano: copa en una mano, turrón en la otra','Para jugar, hay que soltar algo','«Brindo y regateo»'],
+ ['Xai',30,'🐜','Extremo pequeña, un poco blanda',[6,2,5,6],'Pequeña, escurridiza y con buena actitud','Un poco blanda y se cansa rápido','«Dadme cinco minutos... y un respiro»'],
+];
+const labels=['Ritmo','Aguante','Excusas','Digestión'];
+function cards(f){
+  $('#cards').innerHTML=P.filter(p=>f==='all'||(f==='gk'&&['Carla','Mano'].includes(p[0]))).map(p=>
+   `<article class="cromo${p[8]?' star':''}">${p[8]?'<span class="badge-star">⭐ Comodín / Jugadora Estrella</span>':''}<div class="top"><span class="nm">${p[0]}</span><span class="ed">${p[1]} años</span></div>
+    <div class="emo" aria-hidden="true">${p[2]}</div><div class="rol">${p[3]}</div>
+    <div class="st">${p[4].map((v,i)=>`<span>${labels[i]}</span><span class="bar"><i style="width:${v*10}%"></i></span><b>${v}</b>`).join('')}</div>
+    <div class="pp"><b>Fuerte:</b> ${p[5]}</div><div class="pp"><b>Débil:</b> ${p[6]}</div>
+    <div class="mote">${p[7]}</div></article>`).join('');
+}
+$$('.chip').forEach(c=>c.onclick=()=>{$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));cards(c.dataset.f)});
+cards('all');
+
+/* Penalti */
+const svg=$('#pitch'),ball=$('#ball'),gk=$('#gk'),msg=$('#msg'),fx=$('#fx'),wrap=$('#pwrap');
+const sc={g:0,p:0,a:0,f:0};let busy=false,streak=0;
+ball.style.transformOrigin='200px 232px';
+const R={
+ gol:['¡Gooool! El polvorón se atraganta en la red.','Golazo. Se activa el VAR por decibelios y gana quien más grita.','Gol de manual. Vicente celebra sin derramar ni una gota (por poco).','¡Al fondo! El árbol aplaude con sus lucecitas.'],
+ parada:['¡Paradón de rizos! Ni un pelo fuera de sitio.','Mano se estira lo justo, que se despeina.','Parada. Alguien murmura que Carla lo habría cogido antes.','Manos de portera, las únicas permitidas.'],
+ mueble:['No hay fueras: el balón rebota en el aparador y sigue vivo.','Ese chut golpea el árbol. Las luces tiemblan y el balón sigue.','Fuera no existe. Al fondo: «¡Cuidado con la copa de Vicente!»'],
+ anulado:['Gol con la mano anulado. Mary dice que fue sin querer.','Anulado: Mary pasa revisión de manos, resultado pendiente.','Mano clarísima. Mary insiste: «era un rebote».']
+};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function burst(list,n){for(let i=0;i<n;i++){const e=document.createElement('span');e.className='bit';e.textContent=pick(list);e.style.left=(15+Math.random()*70)+'%';e.style.setProperty('--dx',(Math.random()*200-100)+'px');e.style.animationDelay=Math.random()*.25+'s';fx.appendChild(e);setTimeout(()=>e.remove(),1800)}}
+function shake(){wrap.classList.remove('shake');void wrap.offsetWidth;wrap.classList.add('shake')}
+svg.addEventListener('pointerdown',e=>{
+  if(busy)return;busy=true;
+  const r=svg.getBoundingClientRect(),k=400/r.width;
+  let x=(e.clientX-r.left)*k,y=(e.clientY-r.top)*k;
+  y=Math.min(y,215);x=Math.max(10,Math.min(390,x));
+  const inGoal=x>78&&x<322&&y>48&&y<158;
+  ball.style.transform=`translate(${x-200}px,${y-232}px) rotate(${x<200?-720:720}deg) scale(${.55+y/700})`;
+  const zone=x<156?-1:x>244?1:0;const dive=[-1,0,1][Math.floor(Math.random()*3)];
+  gk.style.transform=`translate(${dive*62}px,${dive?-10:0}px) rotate(${dive*20}deg)`;
+  setTimeout(()=>{
+    let t,k2;
+    if(!inGoal){sc.f++;streak=0;t=pick(R.mueble);k2='f';shake();burst(['🪑','🎄','💥'],5)}
+    else if(Math.random()<.15){sc.a++;streak=0;t=pick(R.anulado);k2='a';burst(['🙌','🟨','🚫'],6)}
+    else if(dive===zone){sc.p++;streak=0;t=pick(R.parada);k2='p';burst(['🧤','💇','✋'],6)}
+    else{sc.g++;streak++;t=pick(R.gol);k2='g';shake();burst(['🎉','🍬','⚽','✨','🍷'],12)}
+    if(k2==='g'&&sc.g===3)t+=' ¡Hat-trick de polvorones!';
+    if(k2==='g'&&streak>=2)t+=' Racha de '+streak+' goles.';
+    if(k2==='p'&&sc.p===3)t+=' Tres paradas: Mano pide un descanso para el peinado.';
+    msg.textContent=t;
+    $('#sg').textContent=sc.g;$('#sp').textContent=sc.p;$('#sa').textContent=sc.a;$('#sf').textContent=sc.f;
+    setTimeout(()=>{ball.style.transform='';gk.style.transform='';busy=false},1200);
+  },620);
+});
+svg.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();const r=svg.getBoundingClientRect();svg.dispatchEvent(new PointerEvent('pointerdown',{clientX:r.left+r.width*(.2+Math.random()*.6),clientY:r.top+r.height*(.25+Math.random()*.3)}))}});
+
+/* Árbol */
+const cols=['#d9ae55','#c95050','#f4ecd8','#e8a53c','#e86a6a'],pos=[[100,45],[88,80],[115,85],[70,110],[100,115],[130,115],[50,150],[80,150],[110,150],[140,150],[160,175],[130,180],[100,180],[70,180],[40,180]];
+$('#bulbs').innerHTML=pos.map((p,i)=>`<circle class="bulb" cx="${p[0]}" cy="${p[1]}" r="6" fill="${cols[i%5]}" tabindex="0" role="button" aria-label="Luz ${i+1}"></circle>`).join('');
+const tb=$('#treeBox'),tm=$('#treeMsg');
+const tmsg=['Luz encendida. Alguien dice que gasta mucho.','Apagada. Ahora el árbol parece más serio.','Esta bola dice que el 25 es para sentarse.'];
+function bulbs(){return $$('.bulb')}
+$('#bulbs').addEventListener('click',e=>{if(e.target.classList.contains('bulb')){const o=e.target.style.fill==='rgb(58, 74, 64)';e.target.style.fill=o?'':'#3a4a40';e.target.style.opacity=o?'':.6;tm.textContent=pick(tmsg)}});
+$('#allOn').onclick=()=>{bulbs().forEach(b=>{b.style.fill='';b.style.opacity=''});tm.textContent='Árbol a pleno rendimiento. El contador de la luz llora en silencio.'};
+$('#allOff').onclick=()=>{bulbs().forEach(b=>{b.style.fill='#3a4a40';b.style.opacity=.6});tm.textContent='Apagón navideño. Solo queda la luz de la tele.'};
+$('#villa').onclick=e=>{const on=tb.classList.toggle('twk');tb.classList.toggle('on',on);e.target.textContent=on?'Parar villancico':'Modo villancico';tm.textContent=on?'Luces parpadeando. Se imagina un zambombazo a lo lejos.':'Sin villancico. Se oye un silencio sospechoso.'};
+
+/* Musiquita (Web Audio, sin archivos) */
+let ac=null,mOn=false,mi=0,mt=null;
+const FQ={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99};
+const MEL=[['E',1],['E',1],['E',2],['E',1],['E',1],['E',2],['E',1],['G',1],['C',1.5],['D',.5],['E',4],['F',1],['F',1],['F',1.5],['F',.5],['F',1],['E',1],['E',1],['E',.5],['E',.5],['E',1],['D',1],['D',1],['E',1],['D',2],['G',2]];
+function nota(f,d){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);o.start(t);o.stop(t+d+.05)}
+function paso(){if(!mOn)return;const n=MEL[mi%MEL.length];mi++;nota(FQ[n[0]],n[1]*.26);mt=setTimeout(paso,n[1]*260+(mi%MEL.length===0?900:0))}
+$('#music').onclick=e=>{
+  mOn=!mOn;e.target.setAttribute('aria-pressed',mOn);
+  if(mOn){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();mi=0;paso();e.target.textContent='🔇 Silenciar musiquita';tm.textContent='Suena la musiquita. Si no oyes nada, sube el volumen o quita el modo silencio.'}catch(err){mOn=false;tm.textContent='Tu navegador no deja generar audio.'}}
+  else{clearTimeout(mt);e.target.textContent='🎵 Activar musiquita';tm.textContent='Silencio. El árbol sigue brillando.'}
+};
+
+/* Probador de equipos */
+const names=P.map(p=>p[0]).filter(n=>n!=='Neus');let neus=0;const st={};names.forEach(n=>st[n]=0);st['Carla']=1;st['Mano']=2;
+const fixed=n=>n==='Carla'||n==='Mano';
+function render(){
+  const g=s=>names.filter(n=>st[n]===s).map(n=>`<button class="pl ${s===1?'A':s===2?'B':''} ${fixed(n)?'fixed':''}" data-n="${n}">${fixed(n)?'🧤 ':''}${n}</button>`).join('');
+  const nb='<button class="pl star" data-n="Neus">⭐ Neus (comodín)</button>';
+  $('#tA').innerHTML=g(1)+(neus===1?nb:'');$('#tB').innerHTML=g(2)+(neus===2?nb:'');$('#tN').innerHTML=g(0);
+  $$('.como .btn').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.c===neus));
+  const a=names.filter(n=>st[n]===1).length,b=names.filter(n=>st[n]===2).length;
+  $('#cA').textContent=a+'/5';$('#cB').textContent=b+'/5';
+  let w='';
+  if(a>5||b>5)w='Hay más de 5 en un equipo. Eso es ventaja ilegal, salvo que el árbitro sea familiar.';
+  else if(a===5&&b===5)w='5 contra 5 listo. Queda uno en el banquillo haciendo de árbitro (se acepta oposición).';
+  $('#warn').textContent=w;
+}
+$('#tA').parentNode.parentNode.parentNode.addEventListener('click',()=>{});
+['#tA','#tB','#tN'].forEach(id=>$(id).addEventListener('click',e=>{
+  const n=e.target.dataset&&e.target.dataset.n;if(!n)return;
+  if(n==='Neus'){neus=0;render();return}
+  if(fixed(n)){$('#warn').textContent='Carla y Mano no se tocan: una en cada equipo, es la regla de oro. Usa «Cambiar portera de lado» si quieres.';return}
+  st[n]=(st[n]+1)%3;render();
+}));
+$$('.como .btn').forEach(b=>b.onclick=()=>{neus=+b.dataset.c;render();$('#warn').textContent=neus?'Neus ha sido reclamada por el Equipo '+(neus===1?'Rojo':'Verde')+'. Dice que pasó hambre y que ahora juega por rabia.':'Neus vuelve a estar libre. Se ofrecen turrones para convencerla.'});
+$('#swap').onclick=()=>{[st['Carla'],st['Mano']]=[st['Mano'],st['Carla']];render()};
+$('#clear').onclick=()=>{neus=0;names.forEach(n=>st[n]=0);st['Carla']=1;st['Mano']=2;render()};
+$('#rand').onclick=()=>{
+  names.forEach(n=>st[n]=0);
+  if(Math.random()<.5){st['Carla']=1;st['Mano']=2}else{st['Carla']=2;st['Mano']=1}
+  const rest=names.filter(n=>!fixed(n)).sort(()=>Math.random()-.5);
+  rest.slice(0,4).forEach(n=>st[n]=1);rest.slice(4,8).forEach(n=>st[n]=2);
+  neus=1+Math.floor(Math.random()*2);
+  render();$('#warn').textContent='Sorteo exprés completado. Neus la reclama el Equipo '+(neus===1?'Rojo':'Verde')+'. Nada de esto es oficial, ni vinculante, ni digerible.';
+};
+render();
+})();
+</script>
+</body>
+</html>
